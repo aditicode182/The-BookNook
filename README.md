@@ -1,39 +1,45 @@
 # The BookNook
 
-An online bookstore website built using HTML, CSS, and JavaScript.
+The BookNook is an online bookstore website built using HTML, CSS, and JavaScript.
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
 
-## Project Files
-- index.html
-- style.css
-- script.js
+## Project Structure
+- `index.html` – Website structure
+- `style.css` – Styling and layout
+- `script.js` – JavaScript functionality
 
 ## Project Description
-The BookNook is an online bookstore website project.
+This project is a web-based bookstore interface created as a web development project.
 
 ## Deployment Workflow
-Website files were stored in AWS S3, downloaded to an EC2 instance, and uploaded to GitHub using Git.
+The project files were stored in Amazon S3, downloaded to an AWS EC2 instance, and uploaded to GitHub using Git.
+
+## Author
+aditicode182
 EOFcat > README.md <<'EOF'
 # The BookNook
 
-An online bookstore website built using HTML, CSS, and JavaScript.
+The BookNook is an online bookstore website built using HTML, CSS, and JavaScript.
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
 
-## Project Files
-- index.html
-- style.css
-- script.js
+## Project Structure
+- `index.html` – Website structure
+- `style.css` – Styling and layout
+- `script.js` – JavaScript functionality
 
 ## Project Description
-The BookNook is an online bookstore website project.
+This project is a web-based bookstore interface created as a web development project.
 
 ## Deployment Workflow
-Website files were stored in AWS S3, downloaded to an EC2 instance, and uploaded to GitHub using Git.
+The project files were stored in Amazon S3, downloaded to an AWS EC2 instance, and uploaded to GitHub using Git.
+
+## Author
+aditicode182
