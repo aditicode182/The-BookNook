@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Book Nook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>The Book Nook</h1>
+    <p>Find your next good read.</p>
+  </header>
+  <main>
+    <section class="shop">
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search by title or author">
+        <select id="categoryFilter">
+          <option value="All">All categories</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Science">Science</option>
+          <option value="History">History</option>
+          <option value="Technology">Technology</option>
+          <option value="Self-help">Self-help</option>
+        </select>
+      </div>
+      <div id="bookList" class="book-list"></div>
+    </section>
+    <aside class="cart">
+      <h2>Your cart</h2>
+      <div id="cartItems"></div>
+      <p class="total">Total: <span id="cartTotal">₹0</span></p>
+      <button id="clearCart" class="btn-secondary">Clear cart</button>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
